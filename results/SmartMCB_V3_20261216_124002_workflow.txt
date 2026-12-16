@@ -1,0 +1,12 @@
+SmartMCB TestBench V3 Digital Test Record
+Result: PASS
+Reason: Pickup and current interruption completed; current error <= 10%.
+
+1. Inputs validated: COMPLETE
+2. R-L circuit calculated: COMPLETE
+3. Discrete R-L bank selected: COMPLETE
+4. Fault applied: COMPLETE
+5. Magnetic pickup: DETECTED
+6. Magnetic delay timer: COMPLETE
+7. MCB opening/current extinction: COMPLETE
+8. Final decision: PASS
