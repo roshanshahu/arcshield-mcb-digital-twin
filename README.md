@@ -60,4 +60,4 @@ Team ARCSHIELD, Smart India Hackathon 2026-27
 - (Add other members)
 
 ## Licence
-MIT (see LICENSE). Remove or change if the work is restricted by your college.
+All rights reserved. No use, copying or distribution without written permission from the authors.
