@@ -1,0 +1,15 @@
+# MATLAB
+*.asv
+*.autosave
+*.m~
+*.mex*
+slprj/
+*.slxc
+*.slx.autosave
+*.log
+# OS / editors
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+.vscode/
